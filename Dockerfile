@@ -1,4 +1,4 @@
-ARG N8N_VERSION=3.4.5
+ARG N8N_VERSION=3.5.4
 
 FROM alpine:3.22 AS tool-source
 RUN apk add --no-cache shadow su-exec libbsd
